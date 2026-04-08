@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289463098006",
+    "project_id": "vietnamese-8f8c8",
+    "storage_bucket": "vietnamese-8f8c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289463098006:android:9f50af7400f92922f4c0b7",
+        "android_client_info": {
+          "package_name": "com.example.vietnamese_food"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ0vRVZbsv30KIz0-41-HYUIxN2KraZ7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
